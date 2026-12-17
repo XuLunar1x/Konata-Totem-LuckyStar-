@@ -13,6 +13,8 @@
 [![Discord](https://shields.io)](https://discord.gg)
 [![Ko-fi](https://shields.io)](https://ko-fi.com)
 
+<br>
+
 <img src="https://modrinth.com" alt="Konata Totem Banner" width="600"/>
 
 </div>
@@ -38,4 +40,3 @@
 <div align="center">
 Made with 💖 by <b>XuLunar1x</b>
 </div>
-
