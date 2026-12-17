@@ -2,13 +2,11 @@
 
 # 💠 Konata Totem Resource Pack 💠
 
-<img src="pack.png" alt="Konata Totem Icon" width="160"/>
-
 ### `Minecraft 1.11 – 26.3+` • `256x256` • `100% Safe & Vanilla`
 
 **This project is originally from Modrinth. The source files are available here so you can inspect them and verify that the pack is completely safe and won't harm your PC or laptop.**
 
----
+<img src="banner.png" alt="Konata Totem In-Game Screenshot" width="700"/>
 
 ### 🔗 Official Links
 **[🟢 Download on Modrinth](https://modrinth.com)** • **[🟠 CurseForge](https://curseforge.com)** • **[🟣 Discord](https://discord.gg)** • **[☕ Ko-fi](https://ko-fi.com)**
@@ -25,11 +23,11 @@
 
 ---
 
-## 🖼️ Preview Textures (Inside Repository)
+## 🖼️ Preview Textures
 
-| Default Totem | Eat Totem | Pupue Totem | `:3` Totem | Timotei Totem |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="assets/minecraft/textures/item/totem_of_undying.png" width="80"/> | <img src="assets/minecraft/textures/item/rpc/name_overrides/totem_of_undying_konata_eat_totem_custom_variant-totem_of_undying-mwl209a30ptg.png" width="80"/> | <img src="assets/minecraft/textures/item/rpc/name_overrides/totem_of_undying_pupue_totem_custom_variant-totem_of_undying-mwl0ea2hcurd.png" width="80"/> | <img src="assets/minecraft/textures/item/rpc/name_overrides/totem_of_undying_3_totem_custom_variant-totem_of_undying-mwl1ysz8nu44.png" width="80"/> | <img src="assets/minecraft/textures/item/rpc/name_overrides/totem_of_undying_timotei_totem_custom_variant-totem_of_undying-mwl1d9puketx.png" width="80"/> |
+| Icon | Default Totem | Eat Totem | Pupue Totem | `:3` Totem | Timotei Totem |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="pack.png" width="70"/> | <img src="assets/minecraft/textures/item/totem_of_undying.png" width="70"/> | <img src="assets/minecraft/textures/item/rpc/name_overrides/totem_of_undying_konata_eat_totem_custom_variant-totem_of_undying-mwl209a30ptg.png" width="70"/> | <img src="assets/minecraft/textures/item/rpc/name_overrides/totem_of_undying_pupue_totem_custom_variant-totem_of_undying-mwl0ea2hcurd.png" width="70"/> | <img src="assets/minecraft/textures/item/rpc/name_overrides/totem_of_undying_3_totem_custom_variant-totem_of_undying-mwl1ysz8nu44.png" width="70"/> | <img src="assets/minecraft/textures/item/rpc/name_overrides/totem_of_undying_timotei_totem_custom_variant-totem_of_undying-mwl1d9puketx.png" width="70"/> |
 
 ---
 
@@ -44,4 +42,5 @@
 <div align="center">
 Made with 💖 by <b>XuLunar1x</b>
 </div>
+
 
