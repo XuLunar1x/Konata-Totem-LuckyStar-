@@ -1,19 +1,26 @@
 # 💠 Konata Totem Resource Pack 💠
 
-![Minecraft](https://shields.io)
-![Resolution](https://shields.io)
-![Safe](https://shields.io)
+> [!TIP]
+> **Minecraft 1.11 – 26.3+** • **Resolution: 256x256** • **100% Safe & Vanilla (No Mods Required)**
 
 **This project is originally from Modrinth. The source files are available here so you can inspect them and verify that the pack is completely safe and won't harm your PC or laptop.**
 
-[![Modrinth](https://shields.io)](https://modrinth.com)
-[![CurseForge](https://shields.io)](https://curseforge.com)
-[![Discord](https://shields.io)](https://discord.gg)
-[![Ko-fi](https://shields.io)](https://ko-fi.com)
+---
+
+### 🌐 Official Pages & Socials
+
+| Platform | Link |
+| :--- | :--- |
+| 🟩 **Modrinth** | **[Download on Modrinth](https://modrinth.com)** *(замени на свою ссылку)* |
+| 🟧 **CurseForge** | **[Download on CurseForge](https://curseforge.com)** *(замени на свою ссылку)* |
+| 🟦 **Discord** | **[Join our Discord Community](https://discord.gg)** *(замени на свою ссылку)* |
+| ☕ **Ko-fi** | **[Support my work on Ko-fi](https://ko-fi.com)** *(замени на свою ссылку)* |
 
 ---
 
-![Konata Totem Screenshot](banner.png)
+## 📸 In-Game Preview
+
+<img src="banner.png" alt="Konata Totem Screenshot" width="700"/>
 
 ---
 
@@ -25,7 +32,7 @@
 
 ---
 
-## 🖼️ Preview Textures
+## 🖼️ Totem Variants (From Repository)
 
 | Icon | Default Totem | Eat Totem | Pupue Totem | `:3` Totem | Timotei Totem |
 | :---: | :---: | :---: | :---: | :---: | :---: |
