@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": "Pupue Totem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/rpc/name_overrides/totem_of_undying_pupue_totem_custom_variant-totem_of_undying-mwl0ea2hcurd"
+        }
+      },
+      {
+        "when": "Timotei Totem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/rpc/name_overrides/totem_of_undying_timotei_totem_custom_variant-totem_of_undying-mwl1d9puketx"
+        }
+      },
+      {
+        "when": ":3 Totem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/rpc/name_overrides/totem_of_undying_3_totem_custom_variant-totem_of_undying-mwl1ysz8nu44"
+        }
+      },
+      {
+        "when": "Konata eat Totem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/rpc/name_overrides/totem_of_undying_konata_eat_totem_custom_variant-totem_of_undying-mwl209a30ptg"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/totem_of_undying"
+    }
+  }
+}

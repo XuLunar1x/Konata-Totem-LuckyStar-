@@ -1,0 +1,10 @@
+{
+  "item.totem.use": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "item/totem/use_totem"
+      }
+    ]
+  }
+}

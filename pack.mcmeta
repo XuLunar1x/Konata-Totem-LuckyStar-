@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "description": "Resourcepack Konata totem in Minecraft by XuLunar1x by XuLunar1x",
+    "pack_format": 97,
+    "min_format": [
+      97,
+      0
+    ],
+    "max_format": 103
+  }
+}

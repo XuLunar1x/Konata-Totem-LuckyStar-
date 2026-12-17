@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/totem_of_undying",
+  "textures": {
+    "layer0": "minecraft:item/rpc/name_overrides/totem_of_undying_pupue_totem_custom_variant-totem_of_undying-mwl0ea2hcurd"
+  }
+}
