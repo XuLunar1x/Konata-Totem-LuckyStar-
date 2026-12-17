@@ -1,17 +1,13 @@
-<div align="center">
-
 # 💠 Konata Totem Resource Pack 💠
 
-### `Minecraft 1.11 – 26.3+` • `256x256` • `100% Safe & Vanilla`
+`Minecraft 1.11 – 26.3+` • `256x256` • `100% Safe & Vanilla`
 
 **This project is originally from Modrinth. The source files are available here so you can inspect them and verify that the pack is completely safe and won't harm your PC or laptop.**
 
-<img src="banner.png" alt="Konata Totem In-Game Screenshot" width="700"/>
+![Screenshot](ВСТАВЬ_СЮДА_ТВОЮ_ССЫЛКУ_ОТ_GITHUB)
 
 ### 🔗 Official Links
 **[🟢 Download on Modrinth](https://modrinth.com)** • **[🟠 CurseForge](https://curseforge.com)** • **[🟣 Discord](https://discord.gg)** • **[☕ Ko-fi](https://ko-fi.com)**
-
-</div>
 
 ---
 
@@ -39,8 +35,7 @@
 
 ---
 
-<div align="center">
-Made with 💖 by <b>XuLunar1x</b>
-</div>
+Made with 💖 by **XuLunar1x**
+
 
 
